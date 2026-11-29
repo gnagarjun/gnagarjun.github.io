@@ -4,7 +4,6 @@ Independent Researcher in Quantum Computing | Ph.D. Applicant
 Quantum Information Science · Quantum Error Mitigation · Reversible Computing · Reliable Quantum Computation
 
 📍 Fremont, California, USA
-📧 gnagarjun1990@gmail.com
 💻 GitHub · LinkedIn
 
 About Me
