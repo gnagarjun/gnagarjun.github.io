@@ -6,7 +6,7 @@
     <td valign="middle" style="border:none;">
       <h1 style="margin-top: 0;">Nagarjun Gopalaswamy</h1>
       <p><strong>Independent Researcher in Quantum Computing &amp; Computer Science</strong><br>
-      📍 Fremont, California, USA<br>
+      📍 Bay area, California, USA<br>
       📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/nagarjun-gopalaswamy/">LinkedIn</a></p>
     </td>
   </tr>
