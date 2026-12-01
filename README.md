@@ -1,8 +1,16 @@
-# Nagarjun Gopalaswamy
-
-**Independent Researcher in Quantum Computing & Computer Science**  
-📍 Fremont, California, USA  
-📧  🔗 [GitHub](https://github.com/gnagarjun) · 💼 [LinkedIn](https://www.linkedin.com/in/gnagarjun)
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle" style="border:none;">
+      <img src="profile.JPG" width="140" style="border-radius: 50%;" alt="Nagarjun Gopalaswamy" />
+    </td>
+    <td valign="middle" style="border:none;">
+      <h1 style="margin-top: 0;">Nagarjun Gopalaswamy</h1>
+      <p><strong>Independent Researcher in Quantum Computing &amp; Computer Science</strong><br>
+      📍 Fremont, California, USA<br>
+      📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/nagarjun-gopalaswamy/">LinkedIn</a></p>
+    </td>
+  </tr>
+</table>
 
 > **Research Focus:** Quantum Error Mitigation, Reversible Circuit Verification, Resource-Aware Quantum Benchmarking, and Fault-Tolerant Computational Systems. Actively seeking Ph.D. research opportunities and academic collaborations.
 
@@ -29,7 +37,7 @@
 
 * **Key Contributions:**
   * Designed an automated hardware-verification pipeline combining **Verilog**, **Python**, and **Icarus Verilog** to audit claims in Fiske (*Self-Modifiable Reversible Circuits*, HICSS 2026).
-  * Performed exhaustive 8-state input–output bijection testing of the published $\sigma_3$ reversible gate truth table to verify unitary one-to-one mapping.
+  * Performed exhaustive 8-state input–output bijection testing of the published &sigma;<sub>3</sub> reversible gate truth table to verify unitary one-to-one mapping.
   * Validated control-signal switching between **NAND** and **NOR** logic realizations without physical rewiring across five structural research questions.
 * **Artifacts:**
   * 💻 **Verification Framework:** [GitHub – Quantum Reversible Circuits Verification](https://github.com/gnagarjun) (2026)
