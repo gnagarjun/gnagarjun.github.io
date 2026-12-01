@@ -12,7 +12,7 @@
   </tr>
 </table>
 
-> **Research Focus:** Quantum Error Mitigation, Reversible Circuit Verification, Resource-Aware Quantum Benchmarking, and Fault-Tolerant Computational Systems. Actively seeking Ph.D. research opportunities and academic collaborations.
+> **Research Focus:** Quantum Error Mitigation, Reversible Circuit Verification, Resource-Aware Quantum Benchmarking, and Fault-Tolerant Computational Systems. 
 
 ---
 
