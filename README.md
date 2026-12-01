@@ -7,7 +7,7 @@
       <h1 style="margin-top: 0;">Nagarjun Gopalaswamy</h1>
       <p><strong>Independent Researcher in Quantum Computing &amp; Computer Science</strong><br>
       📍 San Francisco Bay Area, California, USA<br>
-      📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/nagarjun-gopalaswamy/">LinkedIn</a> · ✍️ <a href="https://medium.com/@nagarjungopalaswamy/list/tech-stack-101-51566ccfd725">Medium (Tech Stack 101)</a></p>
+      📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/gnagarjun/">LinkedIn</a> · ✍️ <a href="https://medium.com/@nagarjungopalaswamy/list/tech-stack-101-51566ccfd725">Medium (Tech Stack 101)</a></p>
     </td>
   </tr>
 </table>
