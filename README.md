@@ -6,8 +6,8 @@
     <td valign="middle" style="border:none;">
       <h1 style="margin-top: 0;">Nagarjun Gopalaswamy</h1>
       <p><strong>Independent Researcher in Quantum Computing &amp; Computer Science</strong><br>
-      📍 Bay area, California, USA<br>
-      📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/nagarjun-gopalaswamy/">LinkedIn</a></p>
+      📍 Fremont, California, USA<br>
+      📧  🔗 <a href="https://github.com/gnagarjun">GitHub</a> · 💼 <a href="https://www.linkedin.com/in/nagarjun-gopalaswamy/">LinkedIn</a> · ✍️ <a href="https://medium.com/@nagarjungopalaswamy/list/tech-stack-101-51566ccfd725">Medium (Tech Stack 101)</a></p>
     </td>
   </tr>
 </table>
@@ -55,6 +55,13 @@
 
 ---
 
+## Technical Writing
+
+* **Tech Stack 101 (Medium Series)** — [medium.com/@nagarjungopalaswamy/list/tech-stack-101](https://medium.com/@nagarjungopalaswamy/list/tech-stack-101-51566ccfd725)  
+  An ongoing, year-plus technical blog series breaking down distributed systems architecture, event-driven messaging (Apache Kafka), resilience patterns, and foundational system design principles.
+
+---
+
 ## Education & Academic Training
 
 * **M.S. in Computer Science** — *University of Southern California (USC)*, Los Angeles, CA (2018)
@@ -67,7 +74,15 @@
 ## Industry Engineering Highlights
 
 * **Software Development Engineer III — Expedia Group** *(2018 – 2026)*
-  * **Resilience & Fault Isolation:** Led the circuit-breaker strategy for VRBO checkout stabilization, cutting checkout-related revenue loss from **~$15M to $660K**, and mitigated large-scale event storms through controlled recovery architectures.
-  * **Distributed Systems Scale:** Migrated mission-critical services from in-memory caches to distributed **Redis** and **gRPC** architectures on AWS; built ML-integrated hotel recommendation workflows for Hotwire.com (**+$2M** incremental gross profit).
+  * Led the circuit breaker strategy workstream within a multi-pronged VRBO checkout stabilization initiative, contributing to a reduction in checkout-related revenue loss from approximately $15 million to $660,000 through improved failure isolation and fast-fail behavior.
+  * Led the migration of a critical VRBO service from in-memory caching to distributed Redis, improving fault tolerance, scalability, and resilience under peak load.
+  * Collaborated across multiple engineering teams to diagnose and mitigate a large-scale event storm, designing a controlled recovery strategy that prevented cascading failures and enabled stable system restoration.
+  * Led the design and implementation of migrating a monolithic service's in-memory cache to a centralized cache, including development of a gRPC client integrating the monolith with a data-domain microservice.
+  * Led backend engineering for Expedia Rental Cars global sale execution, collaborating with Titanium GDS on API contract negotiations and enabling EMEA deal availability for the first time.
+  * Designed and implemented a backend workflow integrating data science hotel-vibes models into Hotwire.com, contributing approximately $2 million in incremental gross profit.
+  * Designed, developed, and operated distributed REST and gRPC services using Java, Kotlin, Spring Boot, Redis, MongoDB, MySQL, and Kafka.
+  * Deployed and operated backend services on AWS using progressive deployment strategies and production observability tools, including Splunk and Datadog.
+  * Championed AWS Batch adoption to modernize legacy workloads, improving scalability, operational flexibility, and cost efficiency.
+  * Mentored engineers in algorithms, distributed systems, system design, scalability, and production reliability.
 * **Software Engineer — Novell / Micro Focus** *(2012 – 2016)*
   * Engineered RESTful microservices and synchronization APIs for PlateSpin hypervisor/cloud workload migration, improving server-monitoring throughput by **~40%**.
